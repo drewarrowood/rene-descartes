@@ -1,0 +1,7 @@
+Persona: René Descartes
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 2309926
+SHA-256: 3fc351242f73b24416e008fc062f3b70f22b82cde0039611ac2545abae55c447
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.
