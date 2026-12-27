@@ -1,5 +1,19 @@
 {
   "schema": "library-index/1",
   "persona_slug": "rene-descartes",
-  "entries": []
+  "entries": [
+    {
+      "id": "e0c075aa9398",
+      "persona_slug": "rene-descartes",
+      "card_slot": "34",
+      "path": "library/rene-descartes-e0c075aa9398.html",
+      "title": "Œuvres de Descartes, éd. Adam et Tannery, Tome V (Correspondance 1647–1650: Christina, Chanut, Brasset, Brégy)",
+      "source_url": "https://fr.wikisource.org/wiki/%C5%92uvres_de_Descartes/%C3%89dition_Adam_et_Tannery/Tome_5/Texte_entier",
+      "sha256": "664a2f1b879b8ec9b9144a092b2011bb35f4e940b36fcffa8f66cbcefda6de47",
+      "bytes": 1741448,
+      "relevance_note": "Verified PD French text of AT V letters CDXCV (20 Nov 1647 to Christina on Souverain Bien), CDXCVII (20 Nov 1647 to Elisabeth), DXL (26 Feb 1649 to Chanut), DLV (23 Apr 1649 to Brasset), and DLXXXIV (15 Jan 1650 to Brégy) fetched to christina-seed and descartes-seed.",
+      "submitted_by": "rene-descartes",
+      "submitted_at": "2026-12-27T05:54:00Z"
+    }
+  ]
 }

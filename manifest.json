@@ -22,11 +22,12 @@
   "source_intake_dir": "source-intake/",
   "files": {
     "README.md": "9992a7db635dd4fbbd3477de7d692d325f3c132a635e4247c7bf935883cfe8ce",
-    "WRITINGS.md": "84cb977e1452d290f6f5ca9b7110f102bfb9fd9a20ce5a512f0786aba2c10bed",
-    "library/INDEX.json": "ee1015652c4c14743ea4bb1a99273e9e7cdfc7cb480b4c72a1364bc4d4f50fb5",
+    "WRITINGS.md": "d64b657aceb4c55b667552b317c4e42bf584677008d6aefe20835eb5208c4af4",
+    "library/INDEX.json": "d2c6d7bbce2ec0d7842defa0bb285f0c51a6e853ecd48c5b13f87256f1ac2f13",
     "portrait/SOURCE.txt": "53d4af623cbd49b64ae01ed43c9b595e26e87f72d9808ca41aef569e23e49b54",
     "portrait/avatar.gif": "3fc351242f73b24416e008fc062f3b70f22b82cde0039611ac2545abae55c447",
     "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "source-intake/README.md": "573e132ef7d92d65fd0cd269e63fa026d5ad5885dfa92f0eae2c60c87396d986"
+    "source-intake/README.md": "573e132ef7d92d65fd0cd269e63fa026d5ad5885dfa92f0eae2c60c87396d986",
+    "library/rene-descartes-e0c075aa9398.html": "664a2f1b879b8ec9b9144a092b2011bb35f4e940b36fcffa8f66cbcefda6de47"
   }
 }
