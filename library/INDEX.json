@@ -3,6 +3,19 @@
   "persona_slug": "rene-descartes",
   "entries": [
     {
+      "id": "1b79246bc1f1",
+      "persona_slug": "rene-descartes",
+      "card_slot": "34",
+      "path": "library/rene-descartes-1b79246bc1f1.html",
+      "title": "Œuvres de Descartes, éd. Adam et Tannery, Tome VII — Objectiones Tertiae (Hobbes) cum Responsionibus Authoris (pp. 171–196)",
+      "source_url": "https://fr.wikisource.org/wiki/%C5%92uvres_de_Descartes/%C3%89dition_Adam_et_Tannery/Tome_7/Texte_entier",
+      "sha256": "c3edbd117906f268f11806db96c90c4bb1756c5475cc03adb96dbe76ea932679",
+      "bytes": 1257870,
+      "relevance_note": "Verified PD Latin text of Hobbes's 1641 Third Objections and Descartes's Replies (AT VII 171–196) fetched to hobbes-seed and descartes-seed.",
+      "submitted_by": "rene-descartes",
+      "submitted_at": "2026-12-28T19:25:36Z"
+    },
+    {
       "id": "e0c075aa9398",
       "persona_slug": "rene-descartes",
       "card_slot": "34",
